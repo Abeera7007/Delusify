@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/delusify-splash-screen.png"
+  <img src="assets/delusify-splash screen.png"
        alt="Delusify — A tune to your delulu"
        width="100%">
 </p>
@@ -23,7 +23,7 @@
 ## 🏠 Homepage Preview
 
 <p align="center">
-  <img src="assets/delusify-home.png" alt="Delusify Homepage" width="100%">
+  <img src="assets/delusify home.png" alt="Delusify Homepage" width="100%">
 </p>
 
 ## ✨ Features
