@@ -1,17 +1,32 @@
-# Delusify — A tune to your delulu
 
-A retro-inspired, responsive music-player web app built with **HTML, CSS and vanilla JavaScript**.
+<p align="center">
+  <img src="assets/delusify-splash-screen.png"
+       alt="Delusify — A tune to your delulu"
+       width="100%">
+</p>
 
-## Run it
+<h1 align="center">🎧 Delusify</h1>
 
-1. Extract the ZIP.
-2. Open the `delusify` folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code **Live Server** extension.
-4. Click **Enter Delusify**.
+<p align="center">
+  <strong>A tune to your delulu.</strong>
+  <br>
+  For the overthinkers, daydreamers and professional delusionals.
+</p>
 
-No Node.js, React, Vite or build process is required.
+<p align="center">
+  A retro-inspired, responsive music-player web app built with
+  <strong>HTML, CSS and vanilla JavaScript.</strong>
+</p>
 
-## Included in this first build
+---
+
+## 🏠 Homepage Preview
+
+<p align="center">
+  <img src="assets/delusify-home.png" alt="Delusify Homepage" width="100%">
+</p>
+
+## ✨ Features
 
 - Welcome screen and responsive navigation
 - Home and mood discovery
@@ -24,7 +39,26 @@ No Node.js, React, Vite or build process is required.
 - Guest profile, theme toggle and simple music-personality picker
 - LocalStorage persistence
 
-## Connect Jamendo
+## 🚀 Getting Started
+
+### Run Locally
+
+1. Extract the ZIP.
+2. Open the `delusify` folder in VS Code.
+3. Open `index.html` in a browser, or use the VS Code **Live Server** extension.
+4. Click **Enter Delusify**.
+
+No Node.js, React, Vite or build process is required.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Jamendo API
+- Browser LocalStorage
+
+## 🎵 Connect Jamendo API
 
 1. Create an application at https://developer.jamendo.com/
 2. Copy its Client ID.
@@ -38,14 +72,19 @@ window.DELUSIFY_CONFIG = {
 };
 ```
 
-Jamendo's read API requires a Client ID. The app requests tracks from the Jamendo v3 API and uses returned stream URLs. Review Jamendo's current API terms, track licences, attribution requirements and permitted use before publishing or submitting the project. A Client ID is not a private secret, but do not place OAuth access tokens or other private credentials in frontend code.
+Jamendo's read API requires a Client ID. The app requests tracks from the Jamendo v3 API and uses returned stream URLs.
 
-Official docs:
+Review Jamendo's current API terms, track licences, attribution requirements and permitted use before publishing or submitting the project.
+
+A Client ID is not a private secret, but do not place OAuth access tokens or other private credentials in frontend code.
+
+### Official Documentation
+
 - https://developer.jamendo.com/v3.0/tracks
 - https://developer.jamendo.com/v3.0/authentication
 - https://developer.jamendo.com/v3.0/docs
 
-## Honest prototype limitations
+## ⚠️ Prototype Limitations
 
 - The fallback audio is a tiny browser-generated tone, not a commercial song or a full demo music catalogue.
 - Live streaming and real search require a valid Jamendo Client ID and a working network connection.
@@ -53,7 +92,7 @@ Official docs:
 - There are no real accounts, cross-device sync, WebSockets, direct messages, push notifications, or server-side privacy controls yet.
 - The expanded-player, queue, and advanced playlist-management experiences are initial foundations and can be extended in the next development pass.
 
-## Suggested next development milestones
+## 🔮 Future Improvements
 
 1. Add a polished track detail/queue panel and full expanded player.
 2. Improve playlist track management (add/remove/reorder).
@@ -61,13 +100,24 @@ Official docs:
 4. Add a backend for accounts, profiles, playlists and social activity.
 5. Implement WebSockets and real-time notifications for the community.
 
-## Project structure
+## 📁 Project Structure
 
 ```text
 delusify/
+├── assets/
+│   ├── delusify-splash-screen.png
+│   └── delusify-home.png
 ├── index.html
 ├── styles.css
 ├── app.js
 ├── config.js
 └── README.md
 ```
+
+---
+
+<p align="center">
+  Made with ❤️ and a little delusion.
+  <br>
+  <strong>Delusify — A tune to your delulu.</strong>
+</p>
